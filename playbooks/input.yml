@@ -21,8 +21,8 @@
         home: true
 
     - name: Receive public from head
-      ansible.builtin.authorized_key:
-	      user: '{{ username }}'
+      ansible.posix.authorized_key:
+        user: '{{ username }}'
         key: ~/.ssh/id_rsa.pub
         state: present
     

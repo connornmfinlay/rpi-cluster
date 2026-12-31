@@ -11,6 +11,8 @@ Standalone Ansible playbooks for administering a Raspberry Pi cluster.
 - `host_info.yml` — gathers and prints distro/version facts
 - `monitoring.yml` — reports current CPU, RAM, and disk usage per host
 
+Install the one extra collection first: `ansible-galaxy collection install -r requirements.yml`
+
 ## Related projects
 
 - [agentwatch](https://github.com/connornmfinlay/agentwatch): monitoring and guardrails for AI coding agents
